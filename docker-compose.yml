@@ -108,9 +108,8 @@ services:
       - rabbitmq-data:/var/lib/rabbitmq
 
   # Microservicios - Imágenes de Docker Hub
-  # Reemplaza TU_USUARIO con tu usuario de Docker Hub
   ms-gateway:
-    image: TU_USUARIO/fitlife-gateway:latest
+    image: Mariajose205/fitlife-gateway:latest
     container_name: ms-gateway
     ports:
       - "8080:8080"
@@ -129,7 +128,7 @@ services:
     restart: always
 
   ms-usuarios:
-    image: TU_USUARIO/fitlife-usuarios:latest
+    image: Mariajose205/fitlife-usuarios:latest
     container_name: ms-usuarios
     ports:
       - "8085:8085"
@@ -145,7 +144,7 @@ services:
     restart: always
 
   ms-reservas:
-    image: TU_USUARIO/fitlife-reservas:latest
+    image: Mariajose205/fitlife-reservas:latest
     container_name: ms-reservas
     ports:
       - "8083:8083"
@@ -161,7 +160,7 @@ services:
     restart: always
 
   ms-gestion-pago:
-    image: TU_USUARIO/fitlife-gestionpago:latest
+    image: Mariajose205/fitlife-gestionpago:latest
     container_name: ms-gestion-pago
     ports:
       - "8086:8086"
@@ -183,7 +182,7 @@ services:
     restart: always
 
   ms-notificaciones:
-    image: TU_USUARIO/fitlife-notificaciones:latest
+    image: Mariajose205/fitlife-notificaciones:latest
     container_name: ms-notificaciones
     ports:
       - "8084:8084"
@@ -205,7 +204,7 @@ services:
     restart: always
 
   ms-location:
-    image: TU_USUARIO/fitlife-location:latest
+    image: Mariajose205/fitlife-location:latest
     container_name: ms-location
     ports:
       - "8082:8082"
@@ -221,7 +220,7 @@ services:
     restart: always
 
   frontend:
-    image: TU_USUARIO/fitlife-frontend:latest
+    image: Mariajose205/fitlife-frontend:latest
     container_name: fitlife-frontend
     ports:
       - "3000:80"
